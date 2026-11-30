@@ -513,7 +513,7 @@ window.NUT_MODULES = (window.NUT_MODULES || []).concat([
     id: "x3",
     track: "micro",
     title: "Deteriorantes, indicadores, fungos e benéficos",
-    short: "Deteriorantes e fungos",
+    short: "Deteriorantes/indicadores",
     icon: "i-bulb",
     accent: "blue",
     blurb: "Quem estraga cada alimento, o que os indicadores significam, micotoxinas e probióticos/prebióticos.",

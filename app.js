@@ -6,6 +6,7 @@
   const QUESTIONS = window.NUT_QUESTIONS || [];
   const MATERIALS = window.NUT_MATERIALS || [];
   const GLOSSARY = window.NUT_GLOSSARY || [];
+  const IMAGES = window.NUT_IMAGES || [];
   const PLAN = window.NUT_PLAN || [];
   const STORAGE_KEY = "nut-provas-2026-v1";
   const LETTERS = ["A", "B", "C", "D", "E"];
@@ -29,8 +30,8 @@
       label: "Análises Microbiológicas", exam: "A3/Faltantes · 04/12 · 14h",
       eyebrow: "Análises Microbiológicas · A3/Faltantes · 04/12 · 14h",
       title: "Análises <em>Microbiológicas</em>",
-      note: "protocolos, contagem, deteriorantes, fungos e benéficos",
-      lead: "Foco total na prova de 04/12 (A3/Faltantes, turma 3, sala 305): protocolo de Salmonella, protocolo de Staphylococcus aureus, cálculo pour-plate e spread-plate, deteriorantes e indicadores, microrganismos benéficos e fungos. A lista de conteúdo foi retirada do próprio Moodle da professora Marjo.",
+      note: "protocolos, contagem, fungos, benéficos e imagens",
+      lead: "Foco total na prova de 04/12 (A3/Faltantes, turma 3, sala 305): protocolo de Salmonella, protocolo de Staphylococcus aureus, cálculo pour-plate e spread-plate, deteriorantes e indicadores, microrganismos benéficos, fungos e identificação por imagens (Gram, fungos, colônias, TSI e coagulase). A lista de conteúdo foi retirada do próprio Moodle da professora Marjo. O que é de A1/A2 fica guardado e fora do estudo agora — aqui só entra o que cai na A3.",
       strategy: [
         "Domine a sequência dos protocolos: enriquecimento → plaqueamento seletivo → colônias típicas → confirmação.",
         "Treine os cálculos de UFC com os limites de contagem de cada método (15–300, 15–150, 25–250).",
@@ -42,6 +43,9 @@
   const TRACK_BY_ID = {};
   TRACKS.forEach((track) => { TRACK_BY_ID[track.id] = track; });
   const ACCENT_BY_TRACK = { san: "mustard", materno: "berry", bases: "green", micro: "blue", bioq: "plum" };
+  // Conteúdo de A1/A2 que não cai na A3/Faltantes: fica guardado, mas fora do estudo.
+  const ARCHIVED_MODULES = new Set(["x1", "x2"]);
+  const isModuleArchived = (id) => ARCHIVED_MODULES.has(id);
 
   const $ = (sel, root) => (root || document).querySelector(sel);
   const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
@@ -211,7 +215,7 @@
   }
 
   function modulesOfTrack(trackId) {
-    return MODULES.filter((mod) => mod.track === trackId);
+    return MODULES.filter((mod) => mod.track === trackId && !isModuleArchived(mod.id));
   }
 
   function selectedTrack() {
@@ -224,11 +228,11 @@
 
   function moduleIsVisible(id) {
     const mod = moduleOf(id);
-    return !!mod && (!state.track || mod.track === state.track);
+    return !!mod && !isModuleArchived(mod.id) && (!state.track || mod.track === state.track);
   }
 
   function visibleLessons() {
-    return LESSONS.filter((entry) => !state.track || entry.module.track === state.track);
+    return LESSONS.filter((entry) => !isModuleArchived(entry.module.id) && (!state.track || entry.module.track === state.track));
   }
 
   function visibleCards() {
@@ -518,7 +522,7 @@
     const modulesTitle = $("#home-modules-title");
     if (modulesTitle) modulesTitle.textContent = "Os " + mods.length + " módulos de " + track.short;
     const modulesSub = $("#home-modules-sub");
-    if (modulesSub) modulesSub.textContent = mods.length + " módulos, " + lessons.length + " aulas. Cada módulo tem 3 aulas, 10 flashcards e 10 questões próprias.";
+    if (modulesSub) modulesSub.textContent = mods.length + " módulos, " + lessons.length + " aulas. Os flashcards e as questões acompanham cada tema.";
 
     const focusTitle = $("#focus-title");
     if (focusTitle) focusTitle.textContent = "O que mais cai em " + track.short;
@@ -855,7 +859,7 @@
 
   function openLesson(id) {
     const entry = lessonById(id);
-    if (!entry || (state.track && entry.module.track !== state.track)) {
+    if (!entry || (state.track && entry.module.track !== state.track) || isModuleArchived(entry.module.id)) {
       showLessonEmpty();
       return;
     }
@@ -1116,6 +1120,16 @@
     $("#quiz-q-module").textContent = trackLabel(q.module) + " · " + (mod ? mod.short : "");
     $("#quiz-q-level").textContent = LEVEL_LABEL[q.level] || q.level;
     $("#quiz-question").textContent = q.prompt;
+    const quizImage = $("#quiz-image");
+    if (quizImage) {
+      if (q.image) {
+        quizImage.hidden = false;
+        quizImage.innerHTML = '<img src="' + esc(q.image) + '" alt="Imagem da questão" loading="lazy">';
+      } else {
+        quizImage.hidden = true;
+        quizImage.innerHTML = "";
+      }
+    }
 
     const optionsHost = $("#quiz-options");
     optionsHost.innerHTML = q.options.map((option, i) => {
@@ -1290,6 +1304,7 @@
     return (
       '<article class="review-item ' + (ok ? "ok" : "no") + '">' +
         '<p class="review-origin">' + esc(trackLabel(q.module)) + " · " + esc(mod ? mod.short : "") + " · " + esc(LEVEL_LABEL[q.level] || q.level) + "</p>" +
+        (q.image ? '<img class="review-image" src="' + esc(q.image) + '" alt="Imagem da questão" loading="lazy">' : "") +
         '<p class="review-q">' + esc(q.prompt) + "</p>" +
         '<p class="review-answer"><strong>Correta:</strong> ' + LETTERS[q.answer] + ") " + esc(q.options[q.answer]) +
           (ok ? "" : "<br><strong>Sua resposta:</strong> " + esc(your)) + "</p>" +
@@ -1443,6 +1458,16 @@
     $("#exam-q-module").textContent = trackLabel(q.module) + " · " + (mod ? mod.short : "");
     $("#exam-q-level").textContent = LEVEL_LABEL[q.level] || q.level;
     $("#exam-question").textContent = q.prompt;
+    const examImage = $("#exam-image");
+    if (examImage) {
+      if (q.image) {
+        examImage.hidden = false;
+        examImage.innerHTML = '<img src="' + esc(q.image) + '" alt="Imagem da questão" loading="lazy">';
+      } else {
+        examImage.hidden = true;
+        examImage.innerHTML = "";
+      }
+    }
     $("#exam-options").innerHTML = q.options.map((option, i) =>
       '<button class="option' + (exam.answers[exam.index] === i ? " selected" : "") + '" data-option="' + i + '" aria-pressed="' + (exam.answers[exam.index] === i ? "true" : "false") + '">' +
         '<span class="letter">' + LETTERS[i] + "</span><span>" + esc(option) + "</span>" +
@@ -1761,6 +1786,19 @@
     )).join("");
   }
 
+  /* ------------------------- imagens de estudo -------------------- */
+
+  function renderImageGallery() {
+    const host = $("#micro-image-gallery");
+    if (!host) return;
+    host.innerHTML = IMAGES.map((item) => (
+      '<figure class="image-card">' +
+        '<img src="' + esc(item.src) + '" alt="' + esc(item.title) + '" loading="lazy">' +
+        '<figcaption><strong>' + esc(item.title) + '</strong><p>' + esc(item.caption) + "</p></figcaption>" +
+      "</figure>"
+    )).join("");
+  }
+
   /* --------------------------- glossário -------------------------- */
 
   function renderGlossary() {
@@ -1841,6 +1879,7 @@
   function buildSearchIndex() {
     const index = [];
     LESSONS.forEach((entry) => {
+      if (isModuleArchived(entry.module.id)) return;
       index.push({
         kind: "Aula",
         track: entry.module.track,
@@ -1851,11 +1890,13 @@
     });
     GLOSSARY.forEach((item) => {
       const mod = moduleOf(item.module);
-      index.push({ kind: "Glossário", track: mod ? mod.track : null, id: item.term, title: item.term, text: item.definition });
+      if (!mod || isModuleArchived(mod.id)) return;
+      index.push({ kind: "Glossário", track: mod.track, id: item.term, title: item.term, text: item.definition });
     });
     CARDS.forEach((card) => {
       const mod = moduleOf(card.module);
-      index.push({ kind: "Flashcard", track: mod ? mod.track : null, id: card.id, title: card.front, text: card.back + " " + moduleLabel(card.module) });
+      if (!mod || isModuleArchived(mod.id)) return;
+      index.push({ kind: "Flashcard", track: mod.track, id: card.id, title: card.front, text: card.back + " " + moduleLabel(card.module) });
     });
     return index;
   }
@@ -2414,6 +2455,7 @@
     initTheme();
     updateSubjectChrome();
     bindEvents();
+    renderImageGallery();
     if (selectedTrack()) {
       applySubjectToPage();
     } else {

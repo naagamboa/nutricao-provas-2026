@@ -269,7 +269,7 @@ window.NUT_PLAN = [
     ]
   },
   {
-    id: "d14", track: "micro", day: "Quarta", date: "25/11", title: "Micro: fundamentos e Gram-negativos",
+    id: "d14", track: "micro-old", day: "Quarta", date: "25/11", title: "Micro: fundamentos e Gram-negativos",
     focus: "Morfologia, fatores de crescimento, curva, controle e primeiros patógenos.",
     tasks: [
       { id: "d14t1", text: "Ler as 3 aulas do módulo 1 de Micro.", view: "aprender", lesson: "x1l1" },
@@ -279,7 +279,7 @@ window.NUT_PLAN = [
     ]
   },
   {
-    id: "d15", track: "micro", day: "Quinta", date: "26/11", title: "Micro: Gram-positivos, vírus, fungos e indicadores",
+    id: "d15", track: "micro-old", day: "Quinta", date: "26/11", title: "Micro: Gram-positivos, vírus, fungos e indicadores",
     focus: "Dia mais denso de Micro. Use as tabelas do Resumão e faça o simulado.",
     tasks: [
       { id: "d15t1", text: "Ler as aulas de Gram-positivos e vírus/Cronobacter.", view: "aprender", lesson: "x2l2" },
@@ -289,7 +289,7 @@ window.NUT_PLAN = [
     ]
   },
   {
-    id: "d16", track: "micro", day: "Sexta", date: "27/11", title: "Micro: fungos e estudo dirigido",
+    id: "d16", track: "micro-old", day: "Sexta", date: "27/11", title: "Micro: fungos e estudo dirigido",
     focus: "A prova foi para 04/12. Use o dia para fungos, micotoxinas e as respostas do estudo dirigido.",
     tasks: [
       { id: "d16t1", text: "Ler a aula de fungos e micotoxinas.", view: "aprender", lesson: "x5l1" },

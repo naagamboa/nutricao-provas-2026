@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" >
+  <rect width="800" height="600" fill="#f8f3e8"/>
+  <rect x="18" y="18" width="764" height="564" rx="28" fill="none" stroke="#e2d6c1" stroke-width="3"/>
+  
+  <defs>
+    <radialGradient id="purple" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#d3a9e2"/>
+      <stop offset="62%" stop-color="#9559b0"/>
+      <stop offset="100%" stop-color="#5d2d74"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#3f1f50" stroke-width="3">
+    <circle cx="245" cy="235" r="44" fill="url(#purple)"/>
+    <circle cx="330" cy="205" r="42" fill="url(#purple)"/>
+    <circle cx="300" cy="300" r="43" fill="url(#purple)"/>
+    <circle cx="220" cy="330" r="41" fill="url(#purple)"/>
+    <circle cx="390" cy="270" r="42" fill="url(#purple)"/>
+    <circle cx="470" cy="225" r="43" fill="url(#purple)"/>
+    <circle cx="520" cy="300" r="41" fill="url(#purple)"/>
+    <circle cx="455" cy="345" r="44" fill="url(#purple)"/>
+    <circle cx="600" cy="245" r="42" fill="url(#purple)"/>
+    <circle cx="655" cy="315" r="40" fill="url(#purple)"/>
+    <circle cx="585" cy="365" r="42" fill="url(#purple)"/>
+    <circle cx="700" cy="220" r="38" fill="url(#purple)"/>
+    <circle cx="350" cy="430" r="43" fill="url(#purple)"/>
+    <circle cx="430" cy="455" r="40" fill="url(#purple)"/>
+    <circle cx="260" cy="445" r="42" fill="url(#purple)"/>
+  </g>
+
+</svg>

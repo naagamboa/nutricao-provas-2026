@@ -381,3 +381,22 @@ kbd, .materials-banner span, .exam-badge, .exam-subject-fixed span,
 
 /* Metadados da aula também no piso de 12px */
 .module-pill, .lesson-time, #lesson-minutes, .lesson-foot-mid { font-size: 12px !important; }
+
+/* Imagens de estudo e questões com figura */
+.quiz-image { margin: 14px 0 18px; }
+.quiz-image img { display: block; width: 100%; max-width: 520px; margin: 0 auto; border: 1px solid var(--line); border-radius: 16px; background: #f8f3e8; }
+.review-image { display: block; width: 100%; max-width: 420px; margin: 10px 0 12px; border: 1px solid var(--line); border-radius: 12px; background: #f8f3e8; }
+.lesson-figure { margin: 18px 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.lesson-figure img { display: block; width: 100%; }
+.lesson-figure figcaption { padding: 10px 14px; font-size: 15px; line-height: 1.55; color: var(--muted); }
+.image-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-top: 16px; }
+.image-card { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.image-card img { display: block; width: 100%; }
+.image-card figcaption { padding: 12px 14px; }
+.image-card strong { display: block; font-size: 17px; line-height: 1.35; }
+.image-card p { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: var(--muted); }
+@media (max-width: 520px) {
+  .image-gallery { grid-template-columns: 1fr; }
+}
+
+.lesson-content sub, .summary-panel sub { font-size: 12px !important; line-height: 1; }

@@ -640,6 +640,208 @@ UFC/mL = 225 × 10<sup>5</sup> × 10 = 2,25 × 10<sup>8</sup> UFC/mL.</p>
 `
       }
     ]
+  },
+  {
+    id: "x7",
+    track: "micro",
+    title: "Identificação por imagens",
+    short: "Imagens",
+    icon: "i-search",
+    accent: "blue",
+    blurb: "Formas bacterianas, Gram, fungos, colônias, TSI e coagulase: treino para a prova com imagem.",
+    lessons: [
+      {
+        id: "x7l1",
+        title: "Formas, arranjos e Gram: o que a imagem está mostrando",
+        minutes: 11,
+        intro: "A prova pode mostrar uma microscopia e perguntar o que é. Resolva em três passos: cor de Gram, forma e arranjo.",
+        content: `
+<p class="lead">Em uma imagem de microscopia, não tente adivinhar o nome de cara. Faça três perguntas na ordem: <strong>a bactéria está roxa ou rosada?</strong> (Gram), <strong>qual é a forma?</strong> (coco, bacilo, vibrião, espiral) e <strong>como ela se agrupa?</strong> (isolada, aos pares, em cadeia, em cacho).</p>
+
+<h3>Passo 1 — a cor de Gram</h3>
+<table>
+  <thead><tr><th>Imagem</th><th>Cor</th><th>Interpretação</th></tr></thead>
+  <tbody>
+    <tr><td>Bactérias roxas/violeta</td><td>Gram-positivas</td><td>Parede espessa de peptideoglicano retém o violeta. Ex.: <em>Staphylococcus</em>, <em>Streptococcus</em>, <em>Bacillus</em>, <em>Clostridium</em>, <em>Listeria</em>.</td></tr>
+    <tr><td>Bactérias rosadas/vermelhas</td><td>Gram-negativas</td><td>Parede fina + membrana externa; perdem o violeta e captam a safranina. Ex.: <em>Salmonella</em>, <em>E. coli</em>, <em>Vibrio</em>, <em>Campylobacter</em>, <em>Pseudomonas</em>.</td></tr>
+  </tbody>
+</table>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/gram-positivo-cocos.svg" alt="Cocos Gram-positivos roxos reunidos em cachos">
+  <figcaption><strong>Cocos Gram-positivos em cachos.</strong> A cor roxa e o arranjo em cacho (como uva) sugerem <em>Staphylococcus</em>. Se fossem cadeias, pensaria em <em>Streptococcus</em>.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/gram-negativo-bacilos.svg" alt="Bacilos Gram-negativos rosados dispersos">
+  <figcaption><strong>Bacilos Gram-negativos.</strong> Bastonetes rosados, muitos dispersos. É o padrão de <em>E. coli</em>, <em>Salmonella</em>, <em>Pseudomonas</em> etc. A imagem não fecha gênero sozinha: precisa de bioquímica.</figcaption>
+</figure>
+
+<h3>Passo 2 — a forma</h3>
+<table>
+  <thead><tr><th>Forma</th><th>Como aparece</th><th>Exemplos</th></tr></thead>
+  <tbody>
+    <tr><td>Coco</td><td>Esfera.</td><td><em>Staphylococcus</em>, <em>Streptococcus</em>, <em>Enterococcus</em>.</td></tr>
+    <tr><td>Bacilo</td><td>Bastão reto.</td><td><em>E. coli</em>, <em>Salmonella</em>, <em>Lactobacillus</em>, <em>Bacillus</em>, <em>Clostridium</em>.</td></tr>
+    <tr><td>Vibrião</td><td>Vírgula/curva curta, com flagelo polar.</td><td><em>Vibrio cholerae</em>.</td></tr>
+    <tr><td>Espirilo / espiroqueta</td><td>Espiral; espiroqueta é mais fina e flexível.</td><td><em>Helicobacter</em> (espiral), <em>Treponema</em> (espiroqueta).</td></tr>
+  </tbody>
+</table>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/vibrio.svg" alt="Vibriões rosados em forma de vírgula, com flagelo polar">
+  <figcaption><strong>Vibrião.</strong> Forma de vírgula, Gram-negativo, com flagelo polar. É a morfologia clássica de <em>Vibrio cholerae</em>.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/espirilo.svg" alt="Bactérias espiraladas rosadas">
+  <figcaption><strong>Espirilo.</strong> Espiral ampla; não confundir com vibrião (curva única). <em>Helicobacter pylori</em> é espiralado e urease positivo.</figcaption>
+</figure>
+
+<h3>Passo 3 — o arranjo</h3>
+<ul>
+  <li><strong>Cachos:</strong> <em>Staphylococcus</em>.</li>
+  <li><strong>Cadeias:</strong> <em>Streptococcus</em>, <em>Lactobacillus</em>.</li>
+  <li><strong>Pares (diplo):</strong> diplococos, diplobacilos.</li>
+  <li><strong>Sem arranjo:</strong> bacilos Gram-negativos dispersos, como <em>E. coli</em>.</li>
+</ul>
+
+<div class="callout exam"><strong>Roteiro de resposta</strong><p>“A imagem mostra [forma] [Gram] em [arranjo], compatível com [gênero].” Exemplo: “cocos Gram-positivos em cachos, compatíveis com <em>Staphylococcus</em>”. Se a imagem mostrar só a forma, não invente a espécie: diga o grupo e o que falta para confirmar.</p></div>
+
+<h3>Pegadinhas visuais</h3>
+<ul>
+  <li>Roxo não é “bactéria mais resistente”: é parede mais espessa.</li>
+  <li>Levedura é eucariota e maior que bactéria; não é “coco gigante”.</li>
+  <li>Esporo bacteriano aparece como estrutura refringente dentro do bastão, não como “bolinha solta” de fungo.</li>
+</ul>
+`
+      },
+      {
+        id: "x7l2",
+        title: "Fungos no microscópio: levedura, Aspergillus, Penicillium e Rhizopus",
+        minutes: 12,
+        intro: "Aqui a pergunta é sempre “que estrutura é esta?”. Olhe para a ponta do conidióforo e para o tipo de corpo.",
+        content: `
+<p class="lead">Fungos são eucariotos e podem ser unicelulares (leveduras) ou filamentosos (bolores). Na microscopia, a chave é identificar a <strong>estrutura reprodutiva</strong>: brotamento, vesícula, pincel ou esporângio.</p>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/levedura-brotamento.svg" alt="Leveduras ovais com brotamento e cadeia de pseudo-hifas">
+  <figcaption><strong>Levedura em brotamento.</strong> Células ovais, com uma gema menor saindo da célula-mãe. Algumas formam pseudo-hifas (cadeia de células alongadas). Não é fungo filamentoso verdadeiro.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/aspergillus.svg" alt="Aspergillus com conidióforo, vesícula globosa e conídios radiados">
+  <figcaption><strong><em>Aspergillus</em>.</strong> Conidióforo ereto terminando em <strong>vesícula globosa</strong>; dela saem fiálides com conídios ao redor, formando uma “cabeça” radiada. É o desenho de “dente-de-leão”.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/penicillium.svg" alt="Penicillium com conidióforo ramificado em pincel e cadeias de conídios">
+  <figcaption><strong><em>Penicillium</em>.</strong> Conidióforo ramificado em métulas e fiálides, com cadeias de conídios; o conjunto lembra um <strong>pincel</strong> (penicilo). Não tem vesícula globosa.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/rhizopus.svg" alt="Rhizopus com esporângio globoso e rizoides">
+  <figcaption><strong><em>Rhizopus</em>.</strong> Esporângio globoso no topo de uma haste, com rizoides na base (estruturas que fixam o fungo). É o bolor preto do pão.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/hifas-septadas.svg" alt="Hifa septada A e hifa cenocítica B">
+  <figcaption><strong>Hifas.</strong> A é <strong>septada</strong> (paredes transversais dividindo compartimentos); B é <strong>cenocítica</strong> (não septada). O conjunto de hifas é o micélio.</figcaption>
+</figure>
+
+<h3>Chave de identificação rápida</h3>
+<table>
+  <thead><tr><th>O que você vê</th><th>Estrutura</th><th>Gênero/grupo</th></tr></thead>
+  <tbody>
+    <tr><td>Célula oval com gema menor</td><td>Brotamento</td><td>Levedura (<em>Saccharomyces</em>, <em>Candida</em>).</td></tr>
+    <tr><td>Haste com vesícula redonda e esporos em volta</td><td>Vesícula + conídios</td><td><em>Aspergillus</em>.</td></tr>
+    <tr><td>Haste ramificada em pincel com cadeias de esporos</td><td>Penicilo</td><td><em>Penicillium</em>.</td></tr>
+    <tr><td>Bolsa globosa com esporos dentro</td><td>Esporângio</td><td><em>Rhizopus</em>, <em>Mucor</em>.</td></tr>
+    <tr><td>Filamento com paredes transversais</td><td>Hifa septada</td><td>Muitos bolores (ex.: <em>Penicillium</em>).</td></tr>
+    <tr><td>Filamento contínuo sem septos</td><td>Hifa cenocítica</td><td><em>Rhizopus</em>, <em>Mucor</em>.</td></tr>
+  </tbody>
+</table>
+
+<div class="callout exam"><strong>O desenho do quadro</strong><p>A professora desenhou leveduras com brotamento, <em>Aspergillus</em> com vesícula e <em>Penicillium</em> com pincel, indicando “esporo” e “reprodutivo”. Se a prova mostrar um desenho, procure a <strong>vesícula</strong> (Aspergillus) ou o <strong>pincel ramificado</strong> (Penicillium). Se mostrar células ovais brotando, é levedura.</p></div>
+
+<h3>Não confunda</h3>
+<ul>
+  <li>Esporo de fungo (reprodução) com endósporo bacteriano (sobrevivência).</li>
+  <li>Hifa (filamento) com micélio (conjunto de hifas).</li>
+  <li>Levedura (unicelular) com fungo filamentoso (multicelular).</li>
+  <li><em>Aspergillus</em> (vesícula) com <em>Penicillium</em> (pincel).</li>
+</ul>
+`
+      },
+      {
+        id: "x7l3",
+        title: "Colônias, meios e provas: XLD, BS, Baird-Parker, VRBG, TSI e coagulase",
+        minutes: 13,
+        intro: "A imagem de placa ou tubo é uma pergunta de interpretação. Grave a cor/forma da colônia e o que ela confirma.",
+        content: `
+<p class="lead">Em prova prática, a imagem pode ser uma placa com colônias ou um tubo com prova bioquímica. A pergunta costuma ser “que microrganismo é este?” ou “qual é a interpretação?”. Use a tabela abaixo como mapa.</p>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/xld-salmonella.svg" alt="Placa de XLD com colônias vermelhas de centro negro e algumas amarelas">
+  <figcaption><strong>XLD.</strong> Colônias vermelhas com <strong>centro negro</strong> (H<sub>2</sub>S) são típicas de <em>Salmonella</em>. Colônias amarelas fermentam xilose/lactose e não são <em>Salmonella</em>.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/bs-salmonella.svg" alt="Placa de ágar bismuto sulfito com colônias pretas de brilho metálico">
+  <figcaption><strong>Ágar bismuto sulfito (BS).</strong> Colônias pretas com <strong>brilho metálico</strong> sugerem <em>Salmonella</em>. O BS é seletivo pelo bismuto e pelo verde brilhante.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/baird-parker.svg" alt="Placa de Baird-Parker com colônias pretas e halos claros">
+  <figcaption><strong>Baird-Parker.</strong> Colônias <strong>pretas/cinzas, lisas, com halo opaco/transparente</strong> são típicas de <em>S. aureus</em>. O telurito dá a cor preta; a gema de ovo evidencia os halos.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/vrbg-coliformes.svg" alt="Placa de VRBG com colônias púrpuras e halos">
+  <figcaption><strong>VRBG.</strong> Colônias púrpuras/roxas com halo de precipitação são típicas de enterobactérias/coliformes. Depois se confirmam com oxidase e TSI.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/tsi-salmonella.svg" alt="Tubo de TSI com ápice vermelho, base amarela e precipitado negro">
+  <figcaption><strong>TSI.</strong> Ápice vermelho (lactose/sacarose negativas), base amarela (glicose positiva) e <strong>precipitado negro</strong> (H<sub>2</sub>S) é o padrão clássico de <em>Salmonella</em>.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/coagulase.svg" alt="Dois tubos de coagulase; o da esquerda com coágulo e o da direita líquido">
+  <figcaption><strong>Coagulase.</strong> O tubo da esquerda formou <strong>coágulo</strong> (plasma coagulado) = positivo = <em>S. aureus</em>. O da direita permaneceu líquido = negativo.</figcaption>
+</figure>
+
+<figure class="lesson-figure">
+  <img src="assets/estudo/bolor-pao.svg" alt="Pão com manchas verdes e negras de bolor">
+  <figcaption><strong>Deterioração por fungos.</strong> Manchas verdes/negras e aspecto algodonoso no pão. O micélio pode ir além do que se vê; não basta “tirar a parte mofada”.</figcaption>
+</figure>
+
+<h3>Mapa de interpretação</h3>
+<table>
+  <thead><tr><th>Imagem</th><th>Característica-chave</th><th>Interpretação</th></tr></thead>
+  <tbody>
+    <tr><td>XLD</td><td>Vermelha com centro negro</td><td><em>Salmonella</em> (H<sub>2</sub>S +).</td></tr>
+    <tr><td>BS</td><td>Preta com brilho metálico</td><td><em>Salmonella</em>.</td></tr>
+    <tr><td>Baird-Parker</td><td>Preta com halo opaco/transparente</td><td><em>S. aureus</em> (confirmar coagulase).</td></tr>
+    <tr><td>VRBG</td><td>Púrpura com halo</td><td>Enterobactérias/coliformes (confirmar oxidase/TSI).</td></tr>
+    <tr><td>TSI</td><td>Ápice vermelho, base amarela, H<sub>2</sub>S negro</td><td><em>Salmonella</em>.</td></tr>
+    <tr><td>Coagulase</td><td>Coágulo no plasma</td><td><em>S. aureus</em>.</td></tr>
+    <tr><td>Pão mofado</td><td>Manchas verde/negras</td><td>Bolores deteriorantes (<em>Penicillium</em>, <em>Rhizopus</em>, <em>Aspergillus</em>).</td></tr>
+  </tbody>
+</table>
+
+<div class="callout exam"><strong>Regra de ouro</strong><p>Cor e forma da colônia orientam o gênero, mas <strong>não confirmam sozinhas</strong>. XLD/BS → suspeita de <em>Salmonella</em>; Baird-Parker → suspeita de <em>S. aureus</em>; VRBG → suspeita de enterobactéria. A confirmação vem da bioquímica (TSI, LIA, urease, oxidase) e da sorologia/coagulase.</p></div>
+
+<h3>Se a imagem for um tubo, não uma placa</h3>
+<ul>
+  <li><strong>TSI:</strong> leia ápice (vermelho/amarelo), base (amarelo/vermelho), gás (bolhas) e H<sub>2</sub>S (negro).</li>
+  <li><strong>Coagulase:</strong> coágulo = positivo; líquido = negativo.</li>
+  <li><strong>Urease:</strong> rosa intenso = positivo; amarelo/laranja = negativo.</li>
+  <li><strong>Citrato:</strong> azul = positivo; verde = negativo.</li>
+</ul>
+`
+      }
+    ]
   }
 ]);
 
@@ -721,7 +923,7 @@ window.NUT_QUESTIONS = (window.NUT_QUESTIONS || []).concat([
 
 window.NUT_PLAN = (window.NUT_PLAN || []).concat([
   {
-    id: "d17", track: "micro", day: "Sábado", date: "28/11", title: "Micro: protocolos de Salmonella e S. aureus",
+    id: "d17", track: "micro-old", day: "Sábado", date: "28/11", title: "Micro: protocolos de Salmonella e S. aureus",
     focus: "A prova de 04/12 cobra protocolo. Leia a lógica de cada etapa e faça as questões de fixação.",
     tasks: [
       { id: "d17t1", text: "Ler o protocolo de Salmonella.", view: "aprender", lesson: "x4l1" },
@@ -731,52 +933,54 @@ window.NUT_PLAN = (window.NUT_PLAN || []).concat([
     ]
   },
   {
-    id: "d18", track: "micro", day: "Domingo", date: "29/11", title: "Micro: cálculos e fungos",
-    focus: "Treine pour-plate e spread-plate e comece fungos por morfologia e reprodução.",
+    id: "d18", track: "micro", day: "Domingo", date: "29/11", title: "Micro: protocolos e cálculo",
+    focus: "Comece pelo que mais cai: Salmonella, S. aureus e UFC. Faça as questões logo depois.",
     tasks: [
-      { id: "d18t1", text: "Ler a aula de cálculo de UFC.", view: "aprender", lesson: "x4l3" },
-      { id: "d18t2", text: "Ler fungos: morfologia e reprodução.", view: "aprender", lesson: "x5l1" },
-      { id: "d18t3", text: "Fazer o simulado curto de Micro.", view: "simulado" },
-      { id: "d18t4", text: "Revisar os erros do simulado.", view: "simulado" }
+      { id: "d18t1", text: "Ler o protocolo de Salmonella.", view: "aprender", lesson: "x4l1" },
+      { id: "d18t2", text: "Ler o protocolo de S. aureus.", view: "aprender", lesson: "x4l2" },
+      { id: "d18t3", text: "Ler o cálculo de UFC.", view: "aprender", lesson: "x4l3" },
+      { id: "d18t4", text: "Responder as questões de protocolos e cálculo.", view: "questoes" }
     ]
   },
   {
-    id: "d19", track: "micro", day: "Segunda", date: "30/11", title: "Micro: fungos na indústria e micotoxinas",
+    id: "d19", track: "micro", day: "Segunda", date: "30/11", title: "Micro: fungos e micotoxinas",
     focus: "Dia da prova de Bioquímica; mantenha Micro leve, mas não pule fungos e micotoxinas.",
     tasks: [
-      { id: "d19t1", text: "Ler fungos na indústria e deterioração.", view: "aprender", lesson: "x5l2" },
-      { id: "d19t2", text: "Ler micotoxinas.", view: "aprender", lesson: "x5l3" },
-      { id: "d19t3", text: "Revisar a tabela de micotoxinas no Resumão.", view: "resumo" },
+      { id: "d19t1", text: "Ler fungos: morfologia e reprodução.", view: "aprender", lesson: "x5l1" },
+      { id: "d19t2", text: "Ler fungos na indústria e deterioração.", view: "aprender", lesson: "x5l2" },
+      { id: "d19t3", text: "Ler micotoxinas.", view: "aprender", lesson: "x5l3" },
       { id: "d19t4", text: "Fazer flashcards de fungos.", view: "flashcards" }
     ]
   },
   {
-    id: "d20", track: "micro", day: "Terça", date: "01/12", title: "Micro: probióticos e prebióticos",
-    focus: "Separe probiótico, prebiótico, simbiótico e fermentado. A prova gosta de V/F.",
+    id: "d20", track: "micro", day: "Terça", date: "01/12", title: "Micro: deteriorantes, indicadores e benéficos",
+    focus: "Feche a parte de deteriorantes/indicadores e comece probióticos. A prova gosta de V/F.",
     tasks: [
-      { id: "d20t1", text: "Ler microbiota e probióticos.", view: "aprender", lesson: "x6l1" },
-      { id: "d20t2", text: "Ler prebióticos e simbióticos.", view: "aprender", lesson: "x6l2" },
-      { id: "d20t3", text: "Ler a aula de aplicação prática.", view: "aprender", lesson: "x6l3" },
-      { id: "d20t4", text: "Responder 10 questões de benéficos.", view: "questoes" }
+      { id: "d20t1", text: "Ler deteriorantes: quem estraga o quê.", view: "aprender", lesson: "x3l1" },
+      { id: "d20t2", text: "Ler indicadores microbiológicos e IN 161/2022.", view: "aprender", lesson: "x3l2" },
+      { id: "d20t3", text: "Ler microbiota e probióticos.", view: "aprender", lesson: "x6l1" },
+      { id: "d20t4", text: "Ler prebióticos e simbióticos.", view: "aprender", lesson: "x6l2" },
+      { id: "d20t5", text: "Responder questões de indicadores e benéficos.", view: "questoes" }
     ]
   },
   {
-    id: "d21", track: "micro", day: "Quarta", date: "02/12", title: "Micro: simulado e pontos fracos",
-    focus: "Faça o simulado completo e transforme cada erro em uma revisão de 5 minutos.",
+    id: "d21", track: "micro", day: "Quarta", date: "02/12", title: "Micro: benéficos, imagens e simulado",
+    focus: "Termine benéficos, comece as imagens e faça o simulado completo.",
     tasks: [
-      { id: "d21t1", text: "Fazer o simulado de Micro (20 questões/30 min).", view: "simulado" },
-      { id: "d21t2", text: "Revisar o mapa de erros por módulo.", view: "simulado" },
-      { id: "d21t3", text: "Reler as aulas dos módulos com mais erro.", view: "aprender" },
-      { id: "d21t4", text: "Revisar flashcards marcados para revisar.", view: "flashcards" }
+      { id: "d21t1", text: "Ler a aplicação prática de probióticos.", view: "aprender", lesson: "x6l3" },
+      { id: "d21t2", text: "Ler formas, Gram e arranjos.", view: "aprender", lesson: "x7l1" },
+      { id: "d21t3", text: "Ler fungos no microscópio.", view: "aprender", lesson: "x7l2" },
+      { id: "d21t4", text: "Fazer o simulado de Micro (20 questões/30 min).", view: "simulado" },
+      { id: "d21t5", text: "Revisar o mapa de erros por módulo.", view: "simulado" }
     ]
   },
   {
-    id: "d22", track: "micro", day: "Quinta", date: "03/12", title: "Micro: véspera",
-    focus: "Nada de assunto novo. Protocolos, cálculo, fungos e benéficos: só o essencial.",
+    id: "d22", track: "micro", day: "Quinta", date: "03/12", title: "Micro: imagens de colônias e véspera",
+    focus: "Feche as imagens de XLD, BS, Baird-Parker, TSI e coagulase. Depois, só revisão.",
     tasks: [
-      { id: "d22t1", text: "Ler o Resumão de protocolos e cálculo.", view: "resumo" },
-      { id: "d22t2", text: "Ler o Resumão de fungos e benéficos.", view: "resumo" },
-      { id: "d22t3", text: "Fazer 10 questões dos temas que mais errou.", view: "questoes" },
+      { id: "d22t1", text: "Ler colônias, meios e provas.", view: "aprender", lesson: "x7l3" },
+      { id: "d22t2", text: "Rever a galeria de imagens do Resumão.", view: "resumo" },
+      { id: "d22t3", text: "Rever protocolos, cálculo e fungos.", view: "resumo" },
       { id: "d22t4", text: "Dormir cedo; prova às 14h.", view: "inicio" }
     ]
   },
@@ -826,4 +1030,42 @@ window.NUT_GLOSSARY = (window.NUT_GLOSSARY || []).concat([
   { term: "Patulina", module: "x5", definition: "Micotoxina de Penicillium/Aspergillus em maçã e derivados; teratogênica, carcinogênica e imunotóxica." },
   { term: "Simbiótico", module: "x6", definition: "Produto que combina probiótico e prebiótico, como iogurte com inulina e Lactobacillus." },
   { term: "Exclusão competitiva", module: "x6", definition: "Mecanismo de probióticos que competem por sítios de adesão e nutrientes, dificultando a colonização por patógenos." }
+]);
+
+window.NUT_IMAGES = [
+  { src: "assets/estudo/gram-positivo-cocos.svg", title: "Cocos Gram-positivos", caption: "Roxos e em cachos: padrão de Staphylococcus. A parede espessa retém o violeta." },
+  { src: "assets/estudo/gram-negativo-bacilos.svg", title: "Bacilos Gram-negativos", caption: "Bastonetes rosados e dispersos: E. coli, Salmonella, Pseudomonas etc." },
+  { src: "assets/estudo/vibrio.svg", title: "Vibrião", caption: "Forma de vírgula, com flagelo polar: Vibrio cholerae." },
+  { src: "assets/estudo/espirilo.svg", title: "Espirilo", caption: "Bactéria espiralada: Helicobacter (espiral) ou Treponema (espiroqueta)." },
+  { src: "assets/estudo/levedura-brotamento.svg", title: "Levedura em brotamento", caption: "Célula oval com gema menor; pode formar pseudo-hifas. Não é bolor." },
+  { src: "assets/estudo/aspergillus.svg", title: "Aspergillus", caption: "Conidióforo com vesícula globosa e conídios radiados (forma de dente-de-leão)." },
+  { src: "assets/estudo/penicillium.svg", title: "Penicillium", caption: "Conidióforo ramificado em pincel (penicilo), com cadeias de conídios." },
+  { src: "assets/estudo/rhizopus.svg", title: "Rhizopus", caption: "Esporângio globoso no topo e rizoides na base; bolor preto do pão." },
+  { src: "assets/estudo/hifas-septadas.svg", title: "Hifas A e B", caption: "A é septada (com paredes transversais); B é cenocítica (não septada)." },
+  { src: "assets/estudo/xld-salmonella.svg", title: "Salmonella em XLD", caption: "Colônias vermelhas com centro negro (H2S). Colônias amarelas não são Salmonella." },
+  { src: "assets/estudo/baird-parker.svg", title: "S. aureus em Baird-Parker", caption: "Colônias pretas com halo opaco/transparente; confirmar com coagulase." },
+  { src: "assets/estudo/bs-salmonella.svg", title: "Salmonella em BS", caption: "Colônias pretas com brilho metálico em ágar bismuto sulfito." },
+  { src: "assets/estudo/vrbg-coliformes.svg", title: "Coliformes em VRBG", caption: "Colônias púrpuras com halo; confirmar com oxidase e TSI." },
+  { src: "assets/estudo/bolor-pao.svg", title: "Bolor no pão", caption: "Manchas verde/negras e aspecto algodonoso; o micélio pode ir além da superfície." },
+  { src: "assets/estudo/coagulase.svg", title: "Coagulase", caption: "Tubo da esquerda com coágulo = positivo (S. aureus); direita líquido = negativo." },
+  { src: "assets/estudo/tsi-salmonella.svg", title: "TSI de Salmonella", caption: "Ápice vermelho, base amarela e precipitado negro: glicose +, lactose/sacarose −, H2S +." }
+];
+
+window.NUT_QUESTIONS = (window.NUT_QUESTIONS || []).concat([
+  { id: "q401", module: "x7", level: "facil", image: "assets/estudo/gram-positivo-cocos.svg", prompt: "A imagem mostra cocos arroxeados reunidos em cachos. Qual é a interpretação mais provável?", options: ["Cocos Gram-positivos, compatíveis com Staphylococcus", "Bacilos Gram-negativos, compatíveis com E. coli", "Leveduras em brotamento", "Espirilos Gram-negativos"], answer: 0, explanation: "A cor roxa indica Gram-positivo; a forma esférica é coco; o arranjo em cacho sugere Staphylococcus. Streptococcus formaria cadeias." },
+  { id: "q402", module: "x7", level: "facil", image: "assets/estudo/gram-negativo-bacilos.svg", prompt: "A imagem mostra bastonetes rosados dispersos. Qual é a interpretação?", options: ["Cocos Gram-positivos", "Bacilos Gram-negativos", "Vibriões", "Fungos filamentosos"], answer: 1, explanation: "Bastonetes rosados são bacilos Gram-negativos. A imagem não fecha o gênero; seria preciso bioquímica para diferenciar E. coli, Salmonella, Pseudomonas etc." },
+  { id: "q403", module: "x7", level: "facil", image: "assets/estudo/vibrio.svg", prompt: "A imagem mostra bactérias em forma de vírgula, com flagelo polar. Qual é o agente clássico?", options: ["Vibrio cholerae", "Staphylococcus aureus", "Candida albicans", "Aspergillus"], answer: 0, explanation: "Vibrio cholerae é um bacilo Gram-negativo em forma de vírgula, móvel por flagelo polar, associado à diarreia 'água de arroz'." },
+  { id: "q404", module: "x7", level: "facil", image: "assets/estudo/espirilo.svg", prompt: "A imagem mostra bactérias espiraladas. Qual grupo é compatível?", options: ["Espirilos/espiroquetas", "Cocos em cachos", "Leveduras", "Bacilos com esporo"], answer: 0, explanation: "A forma espiralada caracteriza espirilos e espiroquetas. Helicobacter pylori é um exemplo de espiral; Treponema é uma espiroqueta." },
+  { id: "q405", module: "x7", level: "facil", image: "assets/estudo/levedura-brotamento.svg", prompt: "A imagem mostra células ovais com uma gema menor. O que é?", options: ["Levedura em brotamento", "Bactéria Gram-negativa", "Aspergillus", "Hifa septada"], answer: 0, explanation: "Leveduras são fungos unicelulares que se reproduzem por brotamento (gemulação). A gema menor é a célula-filha se formando." },
+  { id: "q406", module: "x7", level: "medio", image: "assets/estudo/aspergillus.svg", prompt: "A imagem mostra uma haste com vesícula globosa e conídios ao redor. Qual fungo é?", options: ["Aspergillus", "Penicillium", "Rhizopus", "Saccharomyces"], answer: 0, explanation: "Aspergillus tem conidióforo terminando em vesícula globosa, com conídios radiados. Penicillium tem pincel ramificado; Rhizopus tem esporângio." },
+  { id: "q407", module: "x7", level: "medio", image: "assets/estudo/penicillium.svg", prompt: "A imagem mostra conidióforo ramificado em pincel. Qual fungo é?", options: ["Penicillium", "Aspergillus", "Rhizopus", "Candida"], answer: 0, explanation: "O penicilo (pincel ramificado) é a marca de Penicillium. Aspergillus forma vesícula; Rhizopus forma esporângio; Candida é levedura." },
+  { id: "q408", module: "x7", level: "medio", image: "assets/estudo/rhizopus.svg", prompt: "A imagem mostra esporângio globoso com rizoides. Qual fungo é?", options: ["Rhizopus", "Penicillium", "Aspergillus", "Saccharomyces"], answer: 0, explanation: "Rhizopus forma esporângio globoso no topo da haste e rizoides na base; é o bolor preto do pão." },
+  { id: "q409", module: "x7", level: "medio", image: "assets/estudo/hifas-septadas.svg", prompt: "Na imagem, A e B representam hifas. Qual alternativa está correta?", options: ["A é septada; B é cenocítica (não septada)", "A é cenocítica; B é septada", "Ambas são leveduras", "Ambas são bactérias"], answer: 0, explanation: "A hifa A tem paredes transversais (septos); a B é contínua, sem septos regulares (cenocítica). O conjunto de hifas é o micélio." },
+  { id: "q410", module: "x7", level: "medio", image: "assets/estudo/xld-salmonella.svg", prompt: "A imagem mostra colônias vermelhas com centro negro em XLD. Qual é a interpretação?", options: ["Salmonella (H2S positiva)", "Staphylococcus aureus (coagulase positiva)", "Coliformes em VRBG", "Leveduras"], answer: 0, explanation: "No XLD, Salmonella forma colônias vermelhas com centro negro por produção de H2S. Colônias amarelas fermentam xilose/lactose e não são Salmonella." },
+  { id: "q411", module: "x7", level: "medio", image: "assets/estudo/baird-parker.svg", prompt: "A imagem mostra colônias pretas com halo em Baird-Parker. Qual é a interpretação?", options: ["S. aureus; confirmar coagulase", "Salmonella; confirmar TSI", "E. coli; confirmar oxidase", "Penicillium; confirmar esporos"], answer: 0, explanation: "Colônias pretas com halo opaco/transparente em Baird-Parker sugerem S. aureus. A confirmação é o teste da coagulase com plasma de coelho." },
+  { id: "q412", module: "x7", level: "medio", image: "assets/estudo/bs-salmonella.svg", prompt: "A imagem mostra colônias pretas com brilho metálico em ágar bismuto sulfito. Qual é a interpretação?", options: ["Salmonella", "S. aureus", "Coliformes", "Leveduras"], answer: 0, explanation: "O ágar bismuto sulfito (BS) é seletivo para Salmonella; as colônias típicas são pretas com brilho metálico." },
+  { id: "q413", module: "x7", level: "medio", image: "assets/estudo/vrbg-coliformes.svg", prompt: "A imagem mostra colônias púrpuras com halo em VRBG. Qual grupo é sugerido?", options: ["Enterobactérias/coliformes", "Staphylococcus", "Salmonella confirmada", "Fungos filamentosos"], answer: 0, explanation: "VRBG é seletivo para enterobactérias; colônias púrpuras com halo sugerem coliformes/enterobactérias. A confirmação é com oxidase e TSI." },
+  { id: "q414", module: "x7", level: "facil", image: "assets/estudo/bolor-pao.svg", prompt: "A imagem mostra pão com manchas verde-escuras. Qual é a interpretação?", options: ["Deterioração por bolores", "Fermentação por levedura probiótica", "Contaminação por Salmonella", "Cristalização de açúcar"], answer: 0, explanation: "Manchas verde/negras e aspecto algodonoso indicam bolores deteriorantes. O micélio pode estar além da parte visível; não basta remover a superfície." },
+  { id: "q415", module: "x7", level: "medio", image: "assets/estudo/coagulase.svg", prompt: "Na imagem, o tubo da esquerda formou coágulo e o da direita permaneceu líquido. Qual é a interpretação?", options: ["Esquerda: coagulase positiva (S. aureus); direita: negativa", "Esquerda: negativa; direita: positiva", "Ambos são Salmonella", "Ambos são fungos"], answer: 0, explanation: "A coagulase converte fibrinogênio em fibrina e forma coágulo. Coágulo = positivo = S. aureus; líquido = negativo." },
+  { id: "q416", module: "x7", level: "medio", image: "assets/estudo/tsi-salmonella.svg", prompt: "A imagem mostra TSI com ápice vermelho, base amarela e precipitado negro. Qual é a interpretação?", options: ["Salmonella: glicose +, lactose/sacarose −, H2S +", "S. aureus: coagulase +", "E. coli: lactose +, H2S −", "Levedura: fermentação alcoólica"], answer: 0, explanation: "O TSI de Salmonella mostra ápice vermelho (lactose/sacarose negativas), base amarela (glicose positiva) e H2S negro. É uma das provas de confirmação do protocolo." }
 ]);

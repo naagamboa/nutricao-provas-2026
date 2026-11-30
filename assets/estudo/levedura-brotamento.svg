@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" >
+  <rect width="800" height="600" fill="#f8f3e8"/>
+  <rect x="18" y="18" width="764" height="564" rx="28" fill="none" stroke="#e2d6c1" stroke-width="3"/>
+  
+  <defs>
+    <radialGradient id="yeast" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#f7e3b0"/>
+      <stop offset="100%" stop-color="#d8b46a"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#7a5a22" stroke-width="3">
+    <ellipse cx="280" cy="270" rx="58" ry="76" fill="url(#yeast)"/>
+    <ellipse cx="355" cy="215" rx="34" ry="40" fill="url(#yeast)"/>
+    <ellipse cx="520" cy="330" rx="54" ry="72" fill="url(#yeast)"/>
+    <ellipse cx="585" cy="295" rx="28" ry="34" fill="url(#yeast)"/>
+    <ellipse cx="380" cy="420" rx="50" ry="64" fill="url(#yeast)"/>
+    <ellipse cx="455" cy="450" rx="50" ry="64" fill="url(#yeast)"/>
+    <ellipse cx="530" cy="480" rx="50" ry="64" fill="url(#yeast)"/>
+  </g>
+  <g fill="none" stroke="#7a5a22" stroke-width="2" stroke-dasharray="5 6">
+    <path d="M 355 215 Q 400 160 430 155"/>
+    <path d="M 585 295 Q 620 250 645 245"/>
+  </g>
+
+</svg>

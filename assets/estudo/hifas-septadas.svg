@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" >
+  <rect width="800" height="600" fill="#f8f3e8"/>
+  <rect x="18" y="18" width="764" height="564" rx="28" fill="none" stroke="#e2d6c1" stroke-width="3"/>
+  
+  <g fill="#cfe0e8" stroke="#3f5f6f" stroke-width="4">
+    <rect x="100" y="160" width="600" height="70" rx="35"/>
+    <rect x="100" y="360" width="600" height="70" rx="35"/>
+  </g>
+  <g stroke="#3f5f6f" stroke-width="5">
+    <line x1="220" y1="160" x2="220" y2="230"/>
+    <line x1="340" y1="160" x2="340" y2="230"/>
+    <line x1="460" y1="160" x2="460" y2="230"/>
+    <line x1="580" y1="160" x2="580" y2="230"/>
+  </g>
+  <g fill="#3f5f6f" font-family="Arial, sans-serif" font-size="34" font-weight="700">
+    <text x="70" y="210">A</text>
+    <text x="70" y="410">B</text>
+  </g>
+  <g stroke="#3f5f6f" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M 500 395 L 560 330 L 620 330"/>
+  </g>
+
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" >
+  <rect width="800" height="600" fill="#f8f3e8"/>
+  <rect x="18" y="18" width="764" height="564" rx="28" fill="none" stroke="#e2d6c1" stroke-width="3"/>
+  
+  <defs>
+    <radialGradient id="sporangium" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#8f7a98"/>
+      <stop offset="100%" stop-color="#4d3d57"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#3f3347" stroke-width="4">
+    <line x1="400" y1="500" x2="400" y2="285" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="400" cy="225" r="78" fill="url(#sporangium)"/>
+    <g fill="#2f2636" stroke="none">
+      <circle cx="365" cy="195" r="5"/><circle cx="395" cy="185" r="5"/><circle cx="425" cy="200" r="5"/>
+      <circle cx="350" cy="230" r="5"/><circle cx="385" cy="220" r="5"/><circle cx="420" cy="235" r="5"/>
+      <circle cx="365" cy="260" r="5"/><circle cx="405" cy="260" r="5"/><circle cx="440" cy="250" r="5"/>
+      <circle cx="380" cy="170" r="5"/><circle cx="415" cy="170" r="5"/>
+    </g>
+    <g fill="none" stroke="#3f3347" stroke-width="7" stroke-linecap="round">
+      <path d="M 400 500 L 330 545 M 330 545 L 300 565 M 330 545 L 350 570"/>
+      <path d="M 400 500 L 470 545 M 470 545 L 500 565 M 470 545 L 450 570"/>
+      <path d="M 400 500 L 400 560"/>
+    </g>
+  </g>
+
+</svg>
